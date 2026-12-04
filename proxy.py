@@ -200,3 +200,5 @@ def raw_to_objects(address_list, dedupe=True, exclusive_dedupe=False, validate=T
     object_list = construct_object_list(validated_address_list, sourcename)
 
     return object_list
+
+https://raw.githubusercontent.com/zionaube512-sudo/live-vps-proxies/main/socks5.txt
